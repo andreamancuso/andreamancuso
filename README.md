@@ -9,6 +9,7 @@ I'm Andrea. I build things.
 - [RawPair](https://github.com/rawpair/rawpair) - self-hosted terminal sharing and real-time collaborative editing. Elixir, Monaco, `ttyd`.
 
 **Published:**
+- [Liberty Eiffel playground](https://github.com/andreamancuso/liberty-eiffel-wasm-playground) - compile and run Eiffel entirely in the browser using WebAssembly. Contracts, multiple source files, and guided examples. [Try it](https://andreamancuso.github.io/liberty-eiffel-wasm-playground/)
 - [UmkaSharp](https://github.com/andreamancuso/Umka-CSharp) - a .NET 9 bridge for embedding the [Umka](https://github.com/vtereshkov/umka-lang) language in C# applications. Exported function calls, C# callbacks, typed marshalling, host handles, retained native values/fibers, and fork-backed interop via a C shim layer.
 - [osm-static-map-generator](https://github.com/andreamancuso/osm-static-map-generator) - generates static OpenStreetMap images by compositing raster tiles. Available as a Node.js native addon and a WebAssembly module.
 - [JanetSharp](https://github.com/andreamancuso/Janet-CSharp) - a .NET bridge for embedding the [Janet](https://janet-lang.org/) language in C# applications. Full stdlib, bi-directional function calls, GC-safe interop via a C shim layer.
